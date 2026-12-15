@@ -20,7 +20,7 @@ namespace mod_leaderboard\local\source;
  * What a source found: point lines per user, and when the answer may next change on its own.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class result {

@@ -20,7 +20,7 @@ namespace mod_leaderboard\event;
  * Someone viewed a leaderboard.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class course_module_viewed extends \core\event\course_module_viewed {

@@ -23,7 +23,7 @@ use mod_leaderboard\local\ranking_cache;
  * Event observers for mod_leaderboard. See db/events.php.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class observer {

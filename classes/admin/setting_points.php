@@ -24,7 +24,7 @@ namespace mod_leaderboard\admin;
  * (A PARAM_FLOAT text setting only accepts values that are already in PHP's own format.)
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class setting_points extends \admin_setting_configtext {

@@ -23,7 +23,7 @@ namespace mod_leaderboard\privacy;
  * gradebook (which has its own privacy provider) and kept only in Moodle's caches.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class provider implements \core_privacy\local\metadata\null_provider {

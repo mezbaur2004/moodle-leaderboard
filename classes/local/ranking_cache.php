@@ -30,7 +30,7 @@ namespace mod_leaderboard\local;
  * grade history switched off, those changes show after the cache lifetime ("cachettl").
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class ranking_cache {

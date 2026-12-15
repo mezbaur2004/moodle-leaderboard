@@ -23,7 +23,7 @@ use mod_leaderboard\output\mobile;
  * Tests for what students and teachers see: web pages, the course page summary and the app.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 #[\PHPUnit\Framework\Attributes\CoversClass(board::class)]

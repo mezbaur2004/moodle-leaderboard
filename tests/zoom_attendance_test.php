@@ -23,7 +23,7 @@ use mod_leaderboard\local\source\zoom_attendance_source;
  * Tests for Zoom points from local_zoomattendance. Skipped when that plugin is not installed.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 #[\PHPUnit\Framework\Attributes\CoversClass(zoom_attendance_source::class)]

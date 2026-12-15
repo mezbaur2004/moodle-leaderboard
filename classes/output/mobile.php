@@ -26,7 +26,7 @@ use mod_leaderboard\api;
  * the current $USER, never a user id sent by the app.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class mobile {
