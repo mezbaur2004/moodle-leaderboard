@@ -25,7 +25,7 @@ use mod_leaderboard\local\provisioner;
  * create courses web service), and as a retry when adding it straight away failed.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class provision_course extends \core\task\adhoc_task {

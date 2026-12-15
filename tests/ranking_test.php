@@ -26,7 +26,7 @@ use mod_leaderboard\local\source\gradebook_source;
  * Tests for the points engine and rankings.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 #[\PHPUnit\Framework\Attributes\CoversClass(ranking_builder::class)]

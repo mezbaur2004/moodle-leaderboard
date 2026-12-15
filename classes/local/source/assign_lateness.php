@@ -35,7 +35,7 @@ namespace mod_leaderboard\local\source;
  * own date. An assignment with no due date, or no online submission, is never late.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class assign_lateness {

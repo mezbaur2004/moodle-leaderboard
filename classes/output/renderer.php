@@ -20,7 +20,7 @@ namespace mod_leaderboard\output;
  * Renderer for mod_leaderboard. Templates do the work; this class exists so themes can override it.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class renderer extends \plugin_renderer_base {

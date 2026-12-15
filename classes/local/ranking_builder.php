@@ -29,7 +29,7 @@ use mod_leaderboard\local\source\zoom_attendance_source;
  * that is the student role. In a group, only that group's members are ranked.
  *
  * @package    mod_leaderboard
- * @copyright  2026 Pedago Academy
+ * @copyright  2026 Mezbaur Are Rafi
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class ranking_builder {

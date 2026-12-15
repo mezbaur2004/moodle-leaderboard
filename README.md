@@ -183,9 +183,9 @@ the app's own previous / next buttons still include it.
 * `\mod_leaderboard\api` is the public API for other plugins (for example a course dashboard
   block): `find_course_leaderboard()`, `get_summary()`, `get_viewer_ranking()`,
   `get_breakdown()`. Display it with `\mod_leaderboard\output\board`.
-* Points come from sources (`classes/local/source`). Version 1 has the gradebook source. A
-  later version can add a Zoom attendance source (for example from `local_zoom_attendance`)
-  and exclude `zoom` from the gradebook source so nothing counts twice.
+* Points come from sources (`classes/local/source`): the gradebook, and optionally Zoom
+  attendance from `local_zoomattendance`. When the attendance source is used, `zoom` is left out
+  of the gradebook source so nothing counts twice.
 * Rankings are cached (`rankings` cache). Events that can change them only record that the
   course changed (`coursechanged` cache), so bulk grading stays cheap.
 
@@ -200,4 +200,4 @@ vendor/bin/phpunit mod/leaderboard/tests/output_test.php
 
 ## Licence
 
-GNU GPL v3 or later. Copyright 2026 Pedago Academy.
+GNU GPL v3 or later. See [LICENSE](LICENSE). Copyright 2026 Mezbaur Are Rafi.
